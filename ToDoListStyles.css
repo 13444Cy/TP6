@@ -1,0 +1,49 @@
+.container_of_all{
+  display: flex;
+  flex-direction: column;
+}
+.task{
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+  align-items: center;
+  align-content: space-between;
+}
+.input_task{
+  padding:10px;
+  border-radius: 3px;
+}
+.input_task::placeholder{
+  font-size: 16px;
+  
+}
+.add_button{
+  border: none;
+  border-radius: 5px;
+  margin-left: 200px;
+  padding: 10px;
+  color: black;
+  background-color: aqua;
+}
+.Delete_button{
+  border: none;
+  border-radius: 5px;
+  margin-left: 40px;
+  padding: 10px;
+  color: white;
+  background-color: red;
+  
+}
+.Complete_button{
+  border: none;
+  border-radius: 5px;
+  margin-left: 200px;
+  padding: 10px;
+  color: white;
+  background-color: rgb(13, 100, 230);
+}
+.list_of_task{
+  display:  flex;
+  flex-direction: column;
+  column-gap: 20px;
+}
